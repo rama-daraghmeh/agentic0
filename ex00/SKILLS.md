@@ -26,21 +26,10 @@ is to make technology understandable and interesting to everyone.
 ## Observations
 
 ### Prompt A - Vague
-I am a journalist who enjoys discovering stories and sharing
-information with readers. I believe in the importance of accurate
-reporting and clear communication. My goal is to keep people
-informed about the world around them.
+I’m a journalist passionate about exploring stories that shape our world. I specialize in technology, artificial intelligence, and emerging trends, with a focus on making complex topics clear, engaging, and accessible. My goal is to inform, inspire curiosity, and help readers understand not only what is happening, but why it matters.
 
 ### Prompt B - Precise
-I am Sarah Mitchell, an experienced technology journalist at
-The Digital Brief, specializing in artificial intelligence and
-emerging technologies. For eight years, I have explored how
-innovation transforms industries and everyday life. My writing
-combines analytical depth, clarity, and curiosity to make complex
-technological developments accessible and engaging for readers.
+I'm Maya Chen, a journalist specializing in women's football at *L'Équipe*. With 10 years of experience covering the sport, I focus on the stories, players, and moments shaping the women's game. I'm passionate about bringing the energy of the pitch to my readers through insightful analysis, accurate reporting, and compelling storytelling. My mission is to highlight the talent, ambition, and growing influence of women's football worldwide.
 
 ### Comparison
-Prompt B is more useful because it provides specific details
-about the journalist's identity, experience, specialty, and writing
-style. Prompt A is too general and produces an introduction
-that could describe almost any journalist.
+The first prompt defines a general journalist without specifying experience or expertise, while the second creates a detailed persona with a name, specialization, workplace, and 10 years of experience. It also defines a clear writing style: energetic, precise, and passionate. The second prompt is better because it provides more context and clearer instructions, helping AI generate more relevant, consistent, and engaging responses.
