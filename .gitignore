@@ -1,0 +1,4 @@
+.env
+*.py.save
+.vscode/
+helper/

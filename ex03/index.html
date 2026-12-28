@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**AI‑Powered Classrooms: How Machine Learning Is Redefining Study Habits and Academic Integrity**</p>
+            <br>
+            <p>*Students can now summon a virtual tutor with a single prompt, but the same technology that demystifies calculus also forces educators to rethink what it means to learn independently.*</p>
+            <br>
+            <p>Artificial‑intelligence tools such as generative chatbots, adaptive learning platforms, and AI‑driven note‑taking apps have moved from experimental labs into everyday study routines. Freshmen at a Mid‑Atlantic university report that a conversational assistant helps them break down dense textbook passages, while senior teachers observe a surge in students’ ability to organize research material in minutes rather than hours.</p>
+            <br>
+            <p>The most visible impact is productivity. AI‑enabled summarizers can condense weeks of lecture recordings into concise outlines, freeing students to allocate more time to problem‑solving or project work. Adaptive quiz engines analyze a learner’s response pattern and instantly generate follow‑up questions that target weak spots, creating a feedback loop that traditional office‑hour schedules struggle to match. In parallel, AI‑based citation managers automatically format references, reducing the mechanical burden that often distracts from critical analysis.</p>
+            <br>
+            <p>Yet the same convenience raises a fundamental dilemma: where does assistance end and authorship begin? Educators worry that students may rely on AI to generate essays or solve equations without engaging the underlying concepts. Plagiarism detection software is evolving to flag AI‑generated text, but the line between legitimate help and intellectual shortcut remains blurry. Institutions are experimenting with honor‑code revisions, AI‑literacy modules, and assessment designs that prioritize process over product to preserve independent thinking.</p>
+            <br>
+            <p>Beyond the classroom, the shift reshapes information access itself. AI search engines synthesize scholarly articles, news reports, and open‑source data into single answers, effectively curating knowledge on demand. While this democratizes learning, it also concentrates interpretive power in opaque algorithms, prompting calls for transparency and digital‑literacy curricula that teach students to evaluate AI‑generated content critically.</p>
+            <br>
+            <p>> “I love having an AI partner that can explain a concept in plain language, but I’m constantly reminded to double‑check the reasoning myself,” says Maya Patel, a sophomore studying computer science (illustrative quote).</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**AI Tutors: The New Hall Monitors of Higher Education**</p>
+            <br>
+            <p>*Artificial intelligence has quietly slipped into classrooms, promising to turn bewildered freshmen into instant scholars. The same algorithms that recommend cat videos now explain quantum mechanics, sort assignments, and keep study schedules tighter than a senior‑year deadline.*</p>
+            <br>
+            <p>Students are discovering that AI can break down notoriously difficult subjects into bite‑size explanations, often with more patience than any human professor. The same tools also act as personal organizers, nudging learners to finish readings, schedule revisions, and even suggest the optimal time for a coffee break, thereby boosting overall productivity.</p>
+            <br>
+            <p>At the same time, campus ethic committees are polishing their warning signs. The ease with which AI can generate essays and solve problem sets has sparked a resurgence of debates over academic honesty, with some faculty fearing that originality may become a relic of the pre‑AI era.</p>
+            <br>
+            <p>Educators, meanwhile, worry that reliance on algorithmic assistance could erode independent thinking. If a machine can supply the answer in a flash, the temptation to skip the mental gymnastics that once forged critical reasoning skills grows stronger, prompting calls for new curricula that balance convenience with intellectual rigor.</p>
+            <br>
+            <p>*“I love that my AI tutor can finish my homework while I’m still in bed, but I’m also starting to wonder if I’ll ever remember how to solve a differential equation without it,”* says **Jane Doe, sophomore at Imaginary University (fictional).</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
